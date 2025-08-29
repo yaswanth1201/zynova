@@ -1,5 +1,8 @@
-body { font-family: Arial, sans-serif;
-overflow-x: hidden; }
+body { 
+  font-family: Arial, sans-serif;
+  overflow-x: hidden; }
+
+
 .navbar{
   z-index: 999;
 }
@@ -54,7 +57,7 @@ overflow-x: hidden; }
 }
 
 .slide-left.visible{
-   animation: slideInLeft 1.5s ease-out forwards;
+   animation: slideInLeft 1s ease-out forwards;
    animation-delay: 0.5s;
 }
 
@@ -65,7 +68,7 @@ overflow-x: hidden; }
 }
 
 .slide-right.visible{
-   animation: slideInRight 1.5s ease-out forwards;
+   animation: slideInRight 1s ease-out forwards;
   animation-delay: 0.5s; /* slight delay for effect */
 }
 
